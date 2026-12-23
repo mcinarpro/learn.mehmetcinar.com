@@ -1,0 +1,14 @@
+{
+  "name": "Learn",
+  "group": "mehmetcinar.com",
+  "what": "What I am learning, from which courses, and how far I have got",
+  "stage": {
+    "name": "production"
+  },
+  "status": {
+    "name": "on hold"
+  },
+  "runs": [
+    { "name": "Learn", "url": "https://learn.mehmetcinar.com" }
+  ]
+}
